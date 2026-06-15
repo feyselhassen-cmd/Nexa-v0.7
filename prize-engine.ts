@@ -1,0 +1,1 @@
+export const calculatePrize=(fee:number,players:number)=>({pot:fee*players,winnerPrize:fee*players*0.8,houseRevenue:fee*players*0.2});

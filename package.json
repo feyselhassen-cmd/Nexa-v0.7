@@ -1,0 +1,9 @@
+{
+  "name": "nexa-bingo",
+  "private": true,
+  "packageManager": "pnpm",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

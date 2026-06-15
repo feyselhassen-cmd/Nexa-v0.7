@@ -1,0 +1,1 @@
+-- 120 cartelas seed placeholder
